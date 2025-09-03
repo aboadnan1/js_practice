@@ -1,0 +1,157 @@
+
+ body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  margin: 10px 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.screen {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.screen:not(.hidden) {
+  display: flex;
+}
+
+button {
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 25px;
+  border: 2px solid #888;
+  background-color: #fff;
+  transition: 0.3s;
+  font-size: larger;
+  font-weight: bolder;
+}
+
+button:hover {
+  background-color: #eee;
+}
+
+.start-button {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.next-button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  font-size: larger;
+}
+
+.next-button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.question-box {
+  width: 100%;
+}
+
+.question-text {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.question-image {
+  width: 200px;
+  height: 150px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.answer-btn {
+  padding: 10px;
+  border-radius: 25px;
+  border: 2px solid #888;
+  background-color: white;
+  transition: background-color 0.3s;
+}
+
+.answer-btn.selected {
+  background-color: #ccc;
+}
+
+#timer {
+  width: 100%;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 5px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+#timer-progress {
+  width: 100%;
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 1s linear;
+}
+
+.circular-progress {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: conic-gradient(#4caf50 0deg, #ddd 0deg); 
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.circular-progress .inner-circle {
+  width: 110px;
+  height: 110px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 22px;
+  color: #333;
+}
+
+#timer-countdown {
+  background-color: #fff;
+  color: #4caf50;
+  border: 2px solid #4caf50;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.question-text,
+.answer-btn {
+  font-family: 'Edu NSW ACT Foundation', cursive;
+}
+

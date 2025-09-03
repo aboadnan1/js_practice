@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Js project question sample</title>
+  <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Foundation&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="home-screen" class="screen">
+    <button id="start-btn" class="start-button">Start Exam</button>
+  </div>
+
+  <div id="exam-screen" class="screen hidden">
+    <div class="question-box">
+      <h2 id="question-title" class="question-text"></h2>
+      <img id="question-image" class="question-image" src="" alt="Question Image" />
+      <div id="answers-container" class="answers"></div>
+      <button id="next-btn" class="next-button" disabled>Next</button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px; width: 100%;">
+      <div id="timer" style="flex: 1;">
+        <div id="timer-progress"></div>
+      </div>
+      <span id="timer-countdown" style="min-width: 40px; font-size: 18px;">30s</span>
+    </div>
+  </div>
+
+  <div id="result-screen" class="screen hidden">
+    <div class="circular-progress"></div>
+    <p id="score-text"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

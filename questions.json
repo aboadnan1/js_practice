@@ -1,0 +1,62 @@
+[
+  {
+    "title": "What animal is this?",
+    "image": "images/dog.jpg",
+    "answers": ["Dog", "Cat", "Horse"],
+    "correct": "Dog"
+  },
+  {
+    "title": "What animal is this?",
+    "image": "images/CAT.jpg",
+    "answers": ["Dog", "Cat", "Horse"],
+    "correct": "Cat"
+  },
+  {
+    "title": "What fruit is this?",
+    "image": "images/apple.jpg",
+    "answers": ["Banana", "Mango", "Apple"],
+    "correct": "Apple"
+  },
+  {
+    "title": "What vehicle is this?",
+    "image": "images/car.avif",
+    "answers": ["Train", "Car", "Bus"],
+    "correct": "Car"
+  },
+  {
+    "title": "What vehicle is this?",
+    "image": "images/plane.avif",
+    "answers": ["Car", "Plane", "Bicycle"],
+    "correct": "Plane"
+  },
+  {
+    "title": "What kind of building is this?",
+    "image": "images/palace2.jpg",
+    "answers": ["Palace", "Mosque", "School"],
+    "correct": "Palace"
+  },
+  {
+    "title": "What animal is this?",
+    "image": "images/lion.jpg",
+    "answers": ["Lion", "Tiger", "Cat"],
+    "correct": "Lion"
+  },
+  {
+    "title": "What vehicle is this?",
+    "image": "images/metro.jpg",
+    "answers": ["Car", "Plane", "Metro"],
+    "correct": "Metro"
+  },
+  {
+    "title": "What vehicle is this?",
+    "image": "images/horse.png",
+    "answers": ["Cat", "Horse", "Lion"],
+    "correct": "Horse"
+  },
+  {
+    "title": "What vehicle is this?",
+    "image": "images/Elephant.jpg",
+    "answers": ["Horse", "Elephant", "Lion"],
+    "correct": "Elephant"
+  }
+]
